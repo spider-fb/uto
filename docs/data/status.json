@@ -1,6 +1,6 @@
 {
-  "generatedAt" : "2026-12-01T19:08:01.434546501Z",
-  "lastSync" : "2026-12-01T19:08:01.434546501Z",
+  "generatedAt" : "2026-12-02T16:04:59.781441617Z",
+  "lastSync" : "2026-12-02T16:04:59.781441617Z",
   "target" : "test",
   "targetUrl" : "https://pdf-tatwi.blogspot.com",
   "publishMode" : "draft",
@@ -15,7 +15,7 @@
     "id" : "8ghrb",
     "name" : "موقع 8ghrb",
     "url" : "https://8ghrb.com/feed/",
-    "checkedAt" : "2026-12-01T19:08:00.148641936Z",
+    "checkedAt" : "2026-12-02T16:04:55.509667765Z",
     "enabled" : true,
     "ok" : true,
     "items" : 30
@@ -532,6 +532,16 @@
     "attempts" : 0
   } ],
   "history" : [ {
+    "startedAt" : "2026-12-02T16:04:54.434541492Z",
+    "finishedAt" : "2026-12-02T16:04:59.781441617Z",
+    "target" : "test",
+    "discovered" : 0,
+    "published" : 0,
+    "drafts" : 0,
+    "failed" : 0,
+    "pending" : 51,
+    "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
+  }, {
     "startedAt" : "2026-12-01T19:07:59.777362779Z",
     "finishedAt" : "2026-12-01T19:08:01.434546501Z",
     "target" : "test",
@@ -814,16 +824,6 @@
   }, {
     "startedAt" : "2026-11-21T09:41:24.286287628Z",
     "finishedAt" : "2026-11-21T09:41:26.178060215Z",
-    "target" : "test",
-    "discovered" : 0,
-    "published" : 0,
-    "drafts" : 0,
-    "failed" : 0,
-    "pending" : 42,
-    "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
-  }, {
-    "startedAt" : "2026-11-21T01:28:06.152872327Z",
-    "finishedAt" : "2026-11-21T01:28:09.215044061Z",
     "target" : "test",
     "discovered" : 0,
     "published" : 0,
