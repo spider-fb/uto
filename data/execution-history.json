@@ -1,14 +1,4 @@
 [ {
-  "startedAt" : "2026-11-05T02:21:47.338274732Z",
-  "finishedAt" : "2026-11-05T02:21:49.855734540Z",
-  "target" : "test",
-  "discovered" : 0,
-  "published" : 0,
-  "drafts" : 0,
-  "failed" : 0,
-  "pending" : 30,
-  "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
-}, {
   "startedAt" : "2026-11-05T10:45:41.153354185Z",
   "finishedAt" : "2026-11-05T10:45:43.320534184Z",
   "target" : "test",
@@ -998,4 +988,14 @@
   "failed" : 0,
   "pending" : 62,
   "errors" : [ "المصدر موقع 8ghrb: HTTP 522", "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
+}, {
+  "startedAt" : "2026-12-09T11:18:10.209647105Z",
+  "finishedAt" : "2026-12-09T11:18:11.382327534Z",
+  "target" : "test",
+  "discovered" : 20,
+  "published" : 0,
+  "drafts" : 0,
+  "failed" : 0,
+  "pending" : 82,
+  "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
 } ]
