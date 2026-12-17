@@ -1,26 +1,36 @@
 {
-  "generatedAt" : "2026-12-17T18:22:22.778659792Z",
-  "lastSync" : "2026-12-17T18:22:22.778659792Z",
+  "generatedAt" : "2026-12-17T22:46:04.658808589Z",
+  "lastSync" : "2026-12-17T22:46:04.658808589Z",
   "target" : "test",
   "targetUrl" : "https://pdf-tatwi.blogspot.com",
   "publishMode" : "draft",
   "counts" : {
-    "total" : 116,
+    "total" : 117,
     "published" : 0,
     "drafts" : 0,
-    "pending" : 116,
+    "pending" : 117,
     "failed" : 0
   },
   "sources" : [ {
     "id" : "8ghrb",
     "name" : "موقع 8ghrb",
     "url" : "https://8ghrb.com/feed/",
-    "checkedAt" : "2026-12-17T18:22:21.297903466Z",
+    "checkedAt" : "2026-12-17T22:46:02.200729329Z",
     "enabled" : true,
     "ok" : true,
     "items" : 30
   } ],
   "books" : [ {
+    "key" : "de247d8179083c8ec10a1932923b6e58115d7cde",
+    "title" : "رواية بائعة الكتب في نهاية العالم – روث شاو",
+    "link" : "https://8ghrb.com/%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a8%d8%a7%d8%a6%d8%b9%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a8-%d9%81%d9%8a-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%b1%d9%88%d8%ab/",
+    "source" : "موقع 8ghrb",
+    "cover" : "https://8ghrb.com/wp-content/uploads/2026/12/22-62-188x300.jpg",
+    "description" : "مكتبتان صغيرتان في أقصى جنوب نيوزيلندا، وامرأة تحكي حياتها بين رفوفهما. تذكر أنك حملت هذا الكتاب من موقع قهوة 8 غرب لتحميل ومناقشة الكتاب فى جروب قهوة 8 غرب اضغط هنا",
+    "status" : "pending",
+    "discoveredAt" : "2026-12-17T22:46:02.200729329Z",
+    "attempts" : 0
+  }, {
     "key" : "d7a788f938cbfee7affc34ea89ceeda638cb3705",
     "title" : "رواية كوميديا – يوسف فاضل",
     "link" : "https://8ghrb.com/%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%88%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d9%8a%d9%88%d8%b3%d9%81-%d9%81%d8%a7%d8%b6%d9%84/",
@@ -1182,6 +1192,16 @@
     "attempts" : 0
   } ],
   "history" : [ {
+    "startedAt" : "2026-12-17T22:46:01.259084152Z",
+    "finishedAt" : "2026-12-17T22:46:04.658808589Z",
+    "target" : "test",
+    "discovered" : 1,
+    "published" : 0,
+    "drafts" : 0,
+    "failed" : 0,
+    "pending" : 117,
+    "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
+  }, {
     "startedAt" : "2026-12-17T18:22:20.310539540Z",
     "finishedAt" : "2026-12-17T18:22:22.778659792Z",
     "target" : "test",
@@ -1464,16 +1484,6 @@
   }, {
     "startedAt" : "2026-12-04T09:55:13.465528938Z",
     "finishedAt" : "2026-12-04T09:55:15.416313910Z",
-    "target" : "test",
-    "discovered" : 0,
-    "published" : 0,
-    "drafts" : 0,
-    "failed" : 0,
-    "pending" : 51,
-    "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
-  }, {
-    "startedAt" : "2026-12-03T18:08:15.768018849Z",
-    "finishedAt" : "2026-12-03T18:08:18.306374260Z",
     "target" : "test",
     "discovered" : 0,
     "published" : 0,
