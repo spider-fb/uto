@@ -1,14 +1,4 @@
 [ {
-  "startedAt" : "2026-11-19T21:27:04.250140014Z",
-  "finishedAt" : "2026-11-19T21:27:06.881330646Z",
-  "target" : "test",
-  "discovered" : 0,
-  "published" : 0,
-  "drafts" : 0,
-  "failed" : 0,
-  "pending" : 42,
-  "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
-}, {
   "startedAt" : "2026-11-20T03:05:51.712964745Z",
   "finishedAt" : "2026-11-20T03:05:53.943647301Z",
   "target" : "test",
@@ -997,5 +987,15 @@
   "drafts" : 0,
   "failed" : 0,
   "pending" : 140,
+  "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
+}, {
+  "startedAt" : "2026-12-26T12:52:47.757085419Z",
+  "finishedAt" : "2026-12-26T12:52:50.189259348Z",
+  "target" : "test",
+  "discovered" : 14,
+  "published" : 0,
+  "drafts" : 0,
+  "failed" : 0,
+  "pending" : 154,
   "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
 } ]
