@@ -1,14 +1,4 @@
 [ {
-  "startedAt" : "2026-11-21T01:28:06.152872327Z",
-  "finishedAt" : "2026-11-21T01:28:09.215044061Z",
-  "target" : "test",
-  "discovered" : 0,
-  "published" : 0,
-  "drafts" : 0,
-  "failed" : 0,
-  "pending" : 42,
-  "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
-}, {
   "startedAt" : "2026-11-21T09:41:24.286287628Z",
   "finishedAt" : "2026-11-21T09:41:26.178060215Z",
   "target" : "test",
@@ -998,4 +988,14 @@
   "failed" : 0,
   "pending" : 156,
   "errors" : [ "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
+}, {
+  "startedAt" : "2026-12-27T08:43:11.265932634Z",
+  "finishedAt" : "2026-12-27T08:43:41.567371456Z",
+  "target" : "test",
+  "discovered" : 0,
+  "published" : 0,
+  "drafts" : 0,
+  "failed" : 0,
+  "pending" : 156,
+  "errors" : [ "المصدر موقع 8ghrb: request timed out", "أسرار Google غير مضبوطة: تم تخطي النشر وبقيت الكتب قيد الانتظار" ]
 } ]
